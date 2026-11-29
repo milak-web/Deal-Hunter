@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T19:01:30.743Z",
+  "lastUpdated": "2026-11-29T00:44:52.247Z",
   "deals": [
     {
       "title": "Firestone – Idle Clicker Online RPG",
@@ -40,15 +40,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif"
     },
     {
-      "title": "Solace Inc.",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
-      "category": "Game",
-      "expiryDate": "2026-11-29T04:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
-    },
-    {
       "title": "Final Witness",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -58,13 +49,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png"
     },
     {
-      "title": "MOLOKAUST",
+      "title": "Solace Inc.",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://elp3luca.itch.io/molokaust",
+      "link": "https://aplovestudio.itch.io/solace-inc",
       "category": "Game",
-      "expiryDate": "2026-12-20T16:18:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
+      "expiryDate": "2026-11-29T04:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
       "title": "Boots Quest DX",
@@ -77,6 +68,15 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/boots-quest-dx-itch-io-giveaway",
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!"
+    },
+    {
+      "title": "MOLOKAUST",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://elp3luca.itch.io/molokaust",
+      "category": "Game",
+      "expiryDate": "2026-12-20T16:18:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
     },
     {
       "title": "The Lost Apartment",
@@ -106,6 +106,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
     },
     {
+      "title": "Slasher Circus",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://redwolfstudios-deg.itch.io/slasher-circus",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMxODY1MjYwLnBuZw==/315x250%23c/IC%2Ff5K.png"
+    },
+    {
       "title": "Family Manners",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -113,6 +122,15 @@
       "category": "Game",
       "expiryDate": "2026-12-12T04:07:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzMxMTIzMTg2LnBuZw==/315x250%23c/2LhWPW.png"
+    },
+    {
+      "title": "Rotten",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://redwolfstudios-deg.itch.io/rotten",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
     },
     {
       "title": "Quiet West: Butcher noose",
@@ -133,15 +151,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIwMzIyOTU4LnBuZw==/315x250%23c/9PMidy.png"
     },
     {
-      "title": "Aestheta",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/aestheta",
-      "category": "Game",
-      "expiryDate": "2026-11-29T04:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
-    },
-    {
       "title": "Pigeon West: Johnny the Pigeon",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -151,31 +160,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzE1NDI3NTA2LnBuZw==/315x250%23c/E0ZkTJ.png"
     },
     {
-      "title": "Slasher Circus",
+      "title": "Aestheta",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://redwolfstudios-deg.itch.io/slasher-circus",
+      "link": "https://aplovestudio.itch.io/aestheta",
       "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMxODY1MjYwLnBuZw==/315x250%23c/IC%2Ff5K.png"
-    },
-    {
-      "title": "Rotten",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://redwolfstudios-deg.itch.io/rotten",
-      "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
-    },
-    {
-      "title": "The Broken Elevator",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://mandotaria.itch.io/the-broken-elevator",
-      "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyOTIyNjA0LmpwZWc=/315x250%23c/8E6tOx.jpeg"
+      "expiryDate": "2026-11-29T04:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
     },
     {
       "title": "Lord of Chaos",
@@ -187,6 +178,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzI3Nzc1Mjk3LnBuZw==/315x250%23c/GZMMek.png"
     },
     {
+      "title": "The Broken Elevator",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://mandotaria.itch.io/the-broken-elevator",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyOTIyNjA0LmpwZWc=/315x250%23c/8E6tOx.jpeg"
+    },
+    {
       "title": "Rent Due: payment In Blood",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -196,15 +196,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzI4MjUwNTYwLnBuZw==/315x250%23c/ygqxhZ.png"
     },
     {
-      "title": "Roseblight",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/roseblight",
-      "category": "Game",
-      "expiryDate": "2026-11-29T04:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzY4MTUxMjQucG5n/315x250%23c/M9izRy.png"
-    },
-    {
       "title": "Buckler 2",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -212,6 +203,15 @@
       "category": "Game",
       "expiryDate": "2026-11-29T04:59:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzMwNzkyODAuZ2lm/315x250%23c/oQgAEp.gif"
+    },
+    {
+      "title": "Roseblight",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/roseblight",
+      "category": "Game",
+      "expiryDate": "2026-11-29T04:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzY4MTUxMjQucG5n/315x250%23c/M9izRy.png"
     },
     {
       "title": "Lonely in the Winter",
@@ -260,18 +260,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/dead-age-2-gog-giveaway",
       "requirements": "1. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page\r\n2. Scroll down until you find the game banner.\r\n3. Click the \"Get it Free\" button and login into your GOG account to unlock the game."
-    },
-    {
-      "title": "Vertical Drop Heroes HD Steam",
-      "platform": "Fanatical",
-      "originalPrice": "$6.99",
-      "link": "https://www.fanatical.com/en/game/vertical-drop-heroes-hd",
-      "category": "Game",
-      "expiryDate": "2026-11-28T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0967296e680.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway",
-      "requirements": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"activate a Product on Steam\" to redeem your Steam key."
     },
     {
       "title": "A Tiny Sticker Tale",
