@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T04:23:01.061Z",
+  "lastUpdated": "2026-11-30T15:55:29.856Z",
   "deals": [
     {
       "title": "Firestone – Idle Clicker Online RPG",
@@ -28,7 +28,8 @@
       "link": "https://alexander-wiseman.itch.io/fear-assessment",
       "category": "Game",
       "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Smiling Terror",
@@ -37,19 +38,17 @@
       "link": "https://poisonicestudios.itch.io/smiling-terror",
       "category": "Game",
       "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif"
+      "imageUrl": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
-      "title": "Boots Quest DX",
+      "title": "Final Witness",
       "platform": "Itch.io",
-      "originalPrice": "$9.99",
-      "link": "https://discountrealms.itch.io/boots-quest-dx",
+      "originalPrice": "N/A",
+      "link": "https://hexnut-studios.itch.io/final-witness",
       "category": "Game",
-      "expiryDate": "2026-11-30T23:59:59.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/64cd77c7ac5fe.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/boots-quest-dx-itch-io-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!"
+      "expiryDate": "2026-12-02T23:42:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png"
     },
     {
       "title": "The Lost Apartment",
@@ -70,15 +69,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMyOTIyNjA0LmpwZWc=/315x250%23c/8E6tOx.jpeg"
     },
     {
-      "title": "Final Witness",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hexnut-studios.itch.io/final-witness",
-      "category": "Game",
-      "expiryDate": "2026-12-02T23:42:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png"
-    },
-    {
       "title": "Rotten",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -86,15 +76,6 @@
       "category": "Game",
       "expiryDate": "2026-12-02T18:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
-    },
-    {
-      "title": "MOLOKAUST",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://elp3luca.itch.io/molokaust",
-      "category": "Game",
-      "expiryDate": "2026-12-20T16:18:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
     },
     {
       "title": "Family Manners",
@@ -106,13 +87,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMxMTIzMTg2LnBuZw==/315x250%23c/2LhWPW.png"
     },
     {
-      "title": "Rent Due: payment In Blood",
+      "title": "MOLOKAUST",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://xx-vipe475.itch.io/rent-due",
+      "link": "https://elp3luca.itch.io/molokaust",
       "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4MjUwNTYwLnBuZw==/315x250%23c/ygqxhZ.png"
+      "expiryDate": "2026-12-20T16:18:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
     },
     {
       "title": "THE MIDNIGHT BUS",
@@ -124,6 +105,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
     },
     {
+      "title": "Rent Due: payment In Blood",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://xx-vipe475.itch.io/rent-due",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MjUwNTYwLnBuZw==/315x250%23c/ygqxhZ.png"
+    },
+    {
       "title": "Lonely Christmas",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -131,15 +121,6 @@
       "category": "Game",
       "expiryDate": "2026-12-05T06:42:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzE5MzE4MzUyLnBuZw==/315x250%23c/RiwzOb.png"
-    },
-    {
-      "title": "Assassin at Crimson Keep",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://shadowglass.itch.io/assassin-at-crimson-keep",
-      "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE5MTIyMjE0LnBuZw==/315x250%23c/RyQVe5.png"
     },
     {
       "title": "OUTBREAK BREAKER",
@@ -190,18 +171,6 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "Dead Age 2",
-      "platform": "GOG",
-      "originalPrice": "$17.99",
-      "link": "https://www.gog.com/en/game/dead_age_2",
-      "category": "Game",
-      "expiryDate": "2026-11-30T14:40:09.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0969de22e37.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/dead-age-2-gog-giveaway",
-      "requirements": "1. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page\r\n2. Scroll down until you find the game banner.\r\n3. Click the \"Get it Free\" button and login into your GOG account to unlock the game."
-    },
-    {
       "title": "A Tiny Sticker Tale",
       "platform": "Mobile",
       "originalPrice": "$3.99",
@@ -224,6 +193,29 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/contractor-the-clean-up-part-2-epic-games-giveaway",
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library"
+    },
+    {
+      "title": "Boots Quest DX",
+      "platform": "Itch.io",
+      "originalPrice": "$9.99",
+      "link": "https://discountrealms.itch.io/boots-quest-dx",
+      "category": "Game",
+      "expiryDate": "2026-11-30T23:59:59.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/64cd77c7ac5fe.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/boots-quest-dx-itch-io-giveaway",
+      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Assassin at Crimson Keep",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://shadowglass.itch.io/assassin-at-crimson-keep",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE5MTIyMjE0LnBuZw==/315x250%23c/RyQVe5.png",
+      "verificationStatus": "cached-after-provider-error"
     }
   ]
 }
