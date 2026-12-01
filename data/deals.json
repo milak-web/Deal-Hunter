@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T15:55:29.856Z",
+  "lastUpdated": "2026-12-01T06:21:08.156Z",
   "deals": [
     {
       "title": "Firestone – Idle Clicker Online RPG",
@@ -28,27 +28,7 @@
       "link": "https://alexander-wiseman.itch.io/fear-assessment",
       "category": "Game",
       "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Smiling Terror",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://poisonicestudios.itch.io/smiling-terror",
-      "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Final Witness",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hexnut-studios.itch.io/final-witness",
-      "category": "Game",
-      "expiryDate": "2026-12-02T23:42:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
     },
     {
       "title": "The Lost Apartment",
@@ -60,67 +40,14 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
-      "title": "The Broken Elevator",
+      "title": "Smiling Terror",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://mandotaria.itch.io/the-broken-elevator",
+      "link": "https://poisonicestudios.itch.io/smiling-terror",
       "category": "Game",
       "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyOTIyNjA0LmpwZWc=/315x250%23c/8E6tOx.jpeg"
-    },
-    {
-      "title": "Rotten",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://redwolfstudios-deg.itch.io/rotten",
-      "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
-    },
-    {
-      "title": "Family Manners",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://nney.itch.io/family-manners",
-      "category": "Game",
-      "expiryDate": "2026-12-12T04:07:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMxMTIzMTg2LnBuZw==/315x250%23c/2LhWPW.png"
-    },
-    {
-      "title": "MOLOKAUST",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://elp3luca.itch.io/molokaust",
-      "category": "Game",
-      "expiryDate": "2026-12-20T16:18:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
-    },
-    {
-      "title": "THE MIDNIGHT BUS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
-      "category": "Game",
-      "expiryDate": "2026-12-03T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
-    },
-    {
-      "title": "Rent Due: payment In Blood",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://xx-vipe475.itch.io/rent-due",
-      "category": "Game",
-      "expiryDate": "2026-12-02T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4MjUwNTYwLnBuZw==/315x250%23c/ygqxhZ.png"
-    },
-    {
-      "title": "Lonely Christmas",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://askgames.itch.io/lonely-christmas",
-      "category": "Game",
-      "expiryDate": "2026-12-05T06:42:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE5MzE4MzUyLnBuZw==/315x250%23c/RiwzOb.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "OUTBREAK BREAKER",
@@ -195,16 +122,83 @@
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library"
     },
     {
-      "title": "Boots Quest DX",
+      "title": "Final Witness",
       "platform": "Itch.io",
-      "originalPrice": "$9.99",
-      "link": "https://discountrealms.itch.io/boots-quest-dx",
+      "originalPrice": "N/A",
+      "link": "https://hexnut-studios.itch.io/final-witness",
       "category": "Game",
-      "expiryDate": "2026-11-30T23:59:59.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/64cd77c7ac5fe.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/boots-quest-dx-itch-io-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!",
+      "expiryDate": "2026-12-02T23:42:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "The Broken Elevator",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://mandotaria.itch.io/the-broken-elevator",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyOTIyNjA0LmpwZWc=/315x250%23c/8E6tOx.jpeg",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Rotten",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://redwolfstudios-deg.itch.io/rotten",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Family Manners",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://nney.itch.io/family-manners",
+      "category": "Game",
+      "expiryDate": "2026-12-12T04:07:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMxMTIzMTg2LnBuZw==/315x250%23c/2LhWPW.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "MOLOKAUST",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://elp3luca.itch.io/molokaust",
+      "category": "Game",
+      "expiryDate": "2026-12-20T16:18:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "THE MIDNIGHT BUS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "category": "Game",
+      "expiryDate": "2026-12-03T20:40:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Rent Due: payment In Blood",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://xx-vipe475.itch.io/rent-due",
+      "category": "Game",
+      "expiryDate": "2026-12-02T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MjUwNTYwLnBuZw==/315x250%23c/ygqxhZ.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Lonely Christmas",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://askgames.itch.io/lonely-christmas",
+      "category": "Game",
+      "expiryDate": "2026-12-05T06:42:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE5MzE4MzUyLnBuZw==/315x250%23c/RiwzOb.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
