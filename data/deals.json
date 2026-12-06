@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T01:59:14.862Z",
+  "lastUpdated": "2026-12-06T10:01:43.568Z",
   "deals": [
     {
       "title": "Strange Antiquities",
@@ -12,15 +12,6 @@
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"
     },
     {
-      "title": "MOLOKAUST",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://elp3luca.itch.io/molokaust",
-      "category": "Game",
-      "expiryDate": "2026-12-20T16:18:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
-    },
-    {
       "title": "Family Manners",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -30,13 +21,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMxMTIzMTg2LnBuZw==/315x250%23c/2LhWPW.png"
     },
     {
-      "title": "TEDDY",
+      "title": "MOLOKAUST",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://ji10-games.itch.io/teddy",
+      "link": "https://elp3luca.itch.io/molokaust",
       "category": "Game",
-      "expiryDate": "2026-12-15T07:51:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzMjczOTI0LmdpZg==/315x250%23c/iQ%2BuOU.gif"
+      "expiryDate": "2026-12-20T16:18:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI2MjU0MzkyLmpwZw==/315x250%23c/c8KbYq.jpg"
     },
     {
       "title": "Lord of Chaos",
@@ -54,7 +45,8 @@
       "link": "https://grantrimi.itch.io/night-clerk",
       "category": "Game",
       "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "THE MIDNIGHT BUS",
@@ -81,7 +73,8 @@
       "link": "https://hexnut-studios.itch.io/final-witness",
       "category": "Game",
       "expiryDate": "2026-12-09T23:42:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzI5NzY1MjM4LnBuZw==/315x250%23c/2gh88V.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Blank Relish 2",
@@ -102,6 +95,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMwMDMxOTc5LnBuZw==/315x250%23c/uPOQIx.png"
     },
     {
+      "title": "Phobolis - Alpha Test",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://enkida-iva.itch.io/phobolis",
+      "category": "Game",
+      "expiryDate": "2027-01-04T21:44:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzEwNDE5NzI0LnBuZw==/315x250%23c/6C7l%2Bq.png"
+    },
+    {
       "title": "Lost In Transit",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -109,15 +111,6 @@
       "category": "Game",
       "expiryDate": "2026-12-10T10:57:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzI4OTQ2MzYwLnBuZw==/315x250%23c/ZjdSCf.png"
-    },
-    {
-      "title": "Hit The Bullseye",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://rinschneider.itch.io/hit-the-bullseye",
-      "category": "Game",
-      "expiryDate": "2026-12-20T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzMzQwMDEyLnBuZw==/315x250%23c/96ii10.png"
     },
     {
       "title": "Bunny Hill Horror",
@@ -129,25 +122,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzI1OTc3MzcuZ2lm/315x250%23c/htoYpZ.gif"
     },
     {
-      "title": "Rulebound",
-      "platform": "Itch.io",
-      "originalPrice": "$6.99",
-      "link": "https://garagemonke.itch.io/rulebound",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
-    },
-    {
-      "title": "B1t Machine",
+      "title": "Very Realistic Game Dev Simulator",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://madcoder1.itch.io/b1tmachine",
+      "link": "https://worsteventgames.itch.io/very-realistic-game-dev-simulator",
       "category": "Game",
-      "expiryDate": "2026-12-20T09:47:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI0OTg5Mjk4LnBuZw==/315x250%23c/YoQ8Z1.png"
+      "expiryDate": "2026-12-25T14:19:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIzMDIwMDUwLnBuZw==/315x250%23c/%2BObOOm.png"
     },
     {
       "title": "Linda & Joan Prologue: “Four Months Earlier”",
@@ -159,24 +140,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMyNjg3MTUucG5n/315x250%23c/8%2BGZDf.png"
     },
     {
-      "title": "Phobolis - Alpha Test",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://enkida-iva.itch.io/phobolis",
-      "category": "Game",
-      "expiryDate": "2027-01-04T21:44:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzEwNDE5NzI0LnBuZw==/315x250%23c/6C7l%2Bq.png"
-    },
-    {
-      "title": "Very Realistic Game Dev Simulator",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://worsteventgames.itch.io/very-realistic-game-dev-simulator",
-      "category": "Game",
-      "expiryDate": "2026-12-25T14:19:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIzMDIwMDUwLnBuZw==/315x250%23c/%2BObOOm.png"
-    },
-    {
       "title": "Apartment №202",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -186,31 +149,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyOTg1MTMyLnBuZw==/315x250%23c/3DE%2FDo.png"
     },
     {
-      "title": "False Title - RPG",
+      "title": "B1t Machine",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://s-xavier-uy.itch.io/false-title",
+      "link": "https://madcoder1.itch.io/b1tmachine",
       "category": "Game",
-      "expiryDate": "2026-12-16T08:33:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4NTM1MTgyLnBuZw==/315x250%23c/xu%2Fhgb.png"
-    },
-    {
-      "title": "A.O.O.F.A.D: All Of Our Friends Are Dead",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://enkida-iva.itch.io/aoofad",
-      "category": "Game",
-      "expiryDate": "2027-01-04T21:44:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1hZ2UvMTI3OTIvNDE4MjEucG5n/315x250%23c/EqcD3p.png"
-    },
-    {
-      "title": "Cherophobia",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://worsteventgames.itch.io/cherophobia",
-      "category": "Game",
-      "expiryDate": "2026-12-25T14:19:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg"
+      "expiryDate": "2026-12-20T09:47:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI0OTg5Mjk4LnBuZw==/315x250%23c/YoQ8Z1.png"
     },
     {
       "title": "In The Kingdom",
@@ -222,40 +167,51 @@
       "imageUrl": "https://img.itch.zone/aW1hZ2UvODU1Ny8yMzgzMy5wbmc=/315x250%23c/nY1cLc.png"
     },
     {
+      "title": "A.O.O.F.A.D: All Of Our Friends Are Dead",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://enkida-iva.itch.io/aoofad",
+      "category": "Game",
+      "expiryDate": "2027-01-04T21:44:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1hZ2UvMTI3OTIvNDE4MjEucG5n/315x250%23c/EqcD3p.png"
+    },
+    {
+      "title": "Hit The Bullseye",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://rinschneider.itch.io/hit-the-bullseye",
+      "category": "Game",
+      "expiryDate": "2026-12-20T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMzQwMDEyLnBuZw==/315x250%23c/96ii10.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Cherophobia",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://worsteventgames.itch.io/cherophobia",
+      "category": "Game",
+      "expiryDate": "2026-12-25T14:19:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg"
+    },
+    {
+      "title": "False Title - RPG",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://s-xavier-uy.itch.io/false-title",
+      "category": "Game",
+      "expiryDate": "2026-12-16T08:33:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4NTM1MTgyLnBuZw==/315x250%23c/xu%2Fhgb.png"
+    },
+    {
       "title": "NIGHT DUTY",
       "platform": "Itch.io",
       "originalPrice": "N/A",
       "link": "https://kyezdev.itch.io/night-duty",
       "category": "Game",
       "expiryDate": "2026-12-17T05:01:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwNTI0MDkzLnBuZw==/315x250%23c/AcUIP1.png"
-    },
-    {
-      "title": "Disarm",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://duodolgames.itch.io/disarm",
-      "category": "Game",
-      "expiryDate": "2027-01-01T17:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI5MzM1NTg3LmdpZg==/315x250%23c/Jt%2BvQU.gif"
-    },
-    {
-      "title": "Wizcaria Deadlocker",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://mgdreamstudio.itch.io/wizcaria-deadlocker",
-      "category": "Game",
-      "expiryDate": "2026-12-31T20:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzMjQ3NDU0LnBuZw==/315x250%23c/oeR44M.png"
-    },
-    {
-      "title": "Burnt",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://sleepycatstudio.itch.io/burnt",
-      "category": "Game",
-      "expiryDate": "2026-12-17T21:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIyNDYzNTk0LnBuZw==/315x250%23c/bmFhXb.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzIwNTI0MDkzLnBuZw==/315x250%23c/AcUIP1.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "REQUIEM",
@@ -267,6 +223,33 @@
       "imageUrl": "https://img.itch.zone/aW1nLzQ1MzgwODQucG5n/315x250%23c/1z4DLZ.png"
     },
     {
+      "title": "Disarm",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://duodolgames.itch.io/disarm",
+      "category": "Game",
+      "expiryDate": "2027-01-01T17:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI5MzM1NTg3LmdpZg==/315x250%23c/Jt%2BvQU.gif"
+    },
+    {
+      "title": "Burnt",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://sleepycatstudio.itch.io/burnt",
+      "category": "Game",
+      "expiryDate": "2026-12-17T21:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIyNDYzNTk0LnBuZw==/315x250%23c/bmFhXb.png"
+    },
+    {
+      "title": "Rose and Cross",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://zv-games.itch.io/roseandcross",
+      "category": "Game",
+      "expiryDate": "2026-12-31T15:18:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI0MjYyNzA4LnBuZw==/315x250%23c/r0UrdV.png"
+    },
+    {
       "title": "Iridescent Crown / 虹色の王冠",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -276,32 +259,31 @@
       "imageUrl": "https://img.itch.zone/aW1hZ2UvMTAyMzgzLzUwMDY4My5wbmc=/315x250%23c/lpYQ5q.png"
     },
     {
-      "title": "Rose and Cross",
+      "title": "Wizcaria Deadlocker",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://zv-games.itch.io/roseandcross",
+      "link": "https://mgdreamstudio.itch.io/wizcaria-deadlocker",
       "category": "Game",
-      "expiryDate": "2026-12-31T15:18:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI0MjYyNzA4LnBuZw==/315x250%23c/r0UrdV.png",
-      "verificationStatus": "cached-after-provider-error"
+      "expiryDate": "2026-12-31T20:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMjQ3NDU0LnBuZw==/315x250%23c/oeR44M.png"
     },
     {
-      "title": "Leucanthemum Eyes: Reprise",
+      "title": "Everybody Got Mad!",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://kuraishimi.itch.io/leucanthemum-eyes-reprise",
+      "link": "https://enkida-iva.itch.io/everybody-got-mad",
       "category": "Game",
-      "expiryDate": "2027-01-01T02:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzMTU5MTAxLnBuZw==/315x250%23c/POj5vX.png"
+      "expiryDate": "2027-01-04T21:44:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1hZ2UvMTY1MzYvNTk3NDEucG5n/315x250%23c/LTd2Yu.png"
     },
     {
-      "title": "Cosmic Zephyr DX / 宇宙の風DX",
+      "title": "Gyossait Deluxe Edition",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://dylancassidy.itch.io/cosmic-zephyr",
+      "link": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
       "category": "Game",
-      "expiryDate": "2027-01-01T05:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM3Mjc3NjIucG5n/315x250%23c/1zhVlZ.png"
+      "expiryDate": "2027-01-04T21:44:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1hZ2UvNjM0Mi8yMzc4OC5wbmc=/315x250%23c/C4l8wq.png"
     },
     {
       "title": "Floor unknown",
@@ -313,40 +295,31 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMxNjgyMjQyLnBuZw==/315x250%23c/um3cro.png"
     },
     {
-      "title": "Desanctify",
+      "title": "Cosmic Zephyr DX / 宇宙の風DX",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://dreamillustration.itch.io/desanctify",
+      "link": "https://dylancassidy.itch.io/cosmic-zephyr",
       "category": "Game",
-      "expiryDate": "2026-12-31T03:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI5NTg5MjQwLnBuZw==/315x250%23c/64QMyj.png"
+      "expiryDate": "2027-01-01T05:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzM3Mjc3NjIucG5n/315x250%23c/1zhVlZ.png"
     },
     {
-      "title": "Flag Master Guess The Country",
+      "title": "Reincarnated as a Noble - RPG",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://abdouyacin.itch.io/flag-master-guess-the-country",
+      "link": "https://s-xavier-uy.itch.io/reincarnated-as-a-noble",
       "category": "Game",
-      "expiryDate": "2027-01-01T13:45:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMxMzM5NTUyLnBuZw==/315x250%23c/Nst8CG.png"
+      "expiryDate": "2026-12-16T08:33:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4NTM1MjEwLnBuZw==/315x250%23c/%2FFr2wq.png"
     },
     {
-      "title": "UNARRİVED",
+      "title": "MiniColonyAdventures – Build, Expand & Survive",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://aliagayev.itch.io/unarrived",
+      "link": "https://gamebuegar.itch.io/colonyadventure",
       "category": "Game",
-      "expiryDate": "2026-12-31T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI5NDY4Mzc4LnBuZw==/315x250%23c/pOmvwb.png"
-    },
-    {
-      "title": "USED TO",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://stdmire.itch.io/used-to",
-      "category": "Game",
-      "expiryDate": "2026-12-11T23:41:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzMTQzODM3LnBuZw==/315x250%23c/BqHWsL.png"
+      "expiryDate": "2026-12-30T17:50:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI1ODYxNjIyLnBuZw==/315x250%23c/5xN9NN.png"
     },
     {
       "title": "Enoch Never Dies",
@@ -358,15 +331,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzEyODc0NzI4LnBuZw==/315x250%23c/cQgoCP.png"
     },
     {
-      "title": "Deal or Force",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://bayte-realization.itch.io/deal-or-force",
-      "category": "Game",
-      "expiryDate": "2026-12-07T21:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzMTY5Mjc4LnBuZw==/315x250%23c/VeQEfU.png"
-    },
-    {
       "title": "Bunny Hill Horror: Bunny Boiler",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -376,13 +340,31 @@
       "imageUrl": "https://img.itch.zone/aW1nLzQ0Mjc2MjkuZ2lm/315x250%23c/n9EXez.gif"
     },
     {
-      "title": "Reincarnated as a Noble - RPG",
+      "title": "NIGHTBELL",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://s-xavier-uy.itch.io/reincarnated-as-a-noble",
+      "link": "https://truegamesstudio.itch.io/nightbell",
       "category": "Game",
-      "expiryDate": "2026-12-16T08:33:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4NTM1MjEwLnBuZw==/315x250%23c/%2FFr2wq.png"
+      "expiryDate": "2026-12-31T14:57:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI0OTMzODg3LnBuZw==/315x250%23c/iJbE6Y.png"
+    },
+    {
+      "title": "Fragment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://snailspace.itch.io/fragment",
+      "category": "Game",
+      "expiryDate": "2026-12-31T08:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwNDgyODEzLnBuZw==/315x250%23c/vCDi9z.png"
+    },
+    {
+      "title": "The Employment Collection",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://mangotronics.itch.io/the-employment-collection",
+      "category": "Game",
+      "expiryDate": "2026-12-07T19:06:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI3ODg5NTAxLnBuZw==/315x250%23c/Z%2BHrV7.png"
     },
     {
       "title": "The MansterSoft 3-in-1 Fun-Pak",
@@ -439,33 +421,85 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "NIGHTBELL",
+      "title": "Rulebound",
+      "platform": "Itch.io",
+      "originalPrice": "$6.99",
+      "link": "https://garagemonke.itch.io/rulebound",
+      "category": "Game",
+      "expiryDate": "2026-12-31T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "TEDDY",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://truegamesstudio.itch.io/nightbell",
+      "link": "https://ji10-games.itch.io/teddy",
       "category": "Game",
-      "expiryDate": "2026-12-31T14:57:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI0OTMzODg3LnBuZw==/315x250%23c/iJbE6Y.png",
+      "expiryDate": "2026-12-15T07:51:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMjczOTI0LmdpZg==/315x250%23c/iQ%2BuOU.gif",
       "verificationStatus": "cached-after-provider-error"
     },
     {
-      "title": "Fragment",
+      "title": "Leucanthemum Eyes: Reprise",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://snailspace.itch.io/fragment",
+      "link": "https://kuraishimi.itch.io/leucanthemum-eyes-reprise",
       "category": "Game",
-      "expiryDate": "2026-12-31T08:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwNDgyODEzLnBuZw==/315x250%23c/vCDi9z.png",
+      "expiryDate": "2027-01-01T02:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMTU5MTAxLnBuZw==/315x250%23c/POj5vX.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
-      "title": "MiniColonyAdventures – Build, Expand & Survive",
+      "title": "Desanctify",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://gamebuegar.itch.io/colonyadventure",
+      "link": "https://dreamillustration.itch.io/desanctify",
       "category": "Game",
-      "expiryDate": "2026-12-30T17:50:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI1ODYxNjIyLnBuZw==/315x250%23c/5xN9NN.png",
+      "expiryDate": "2026-12-31T03:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI5NTg5MjQwLnBuZw==/315x250%23c/64QMyj.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Flag Master Guess The Country",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://abdouyacin.itch.io/flag-master-guess-the-country",
+      "category": "Game",
+      "expiryDate": "2027-01-01T13:45:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMxMzM5NTUyLnBuZw==/315x250%23c/Nst8CG.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "UNARRİVED",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aliagayev.itch.io/unarrived",
+      "category": "Game",
+      "expiryDate": "2026-12-31T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI5NDY4Mzc4LnBuZw==/315x250%23c/pOmvwb.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "USED TO",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://stdmire.itch.io/used-to",
+      "category": "Game",
+      "expiryDate": "2026-12-11T23:41:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMTQzODM3LnBuZw==/315x250%23c/BqHWsL.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Deal or Force",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://bayte-realization.itch.io/deal-or-force",
+      "category": "Game",
+      "expiryDate": "2026-12-07T21:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMTY5Mjc4LnBuZw==/315x250%23c/VeQEfU.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
