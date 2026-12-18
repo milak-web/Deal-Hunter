@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T07:34:47.994Z",
+  "lastUpdated": "2026-12-18T14:32:57.817Z",
   "deals": [
     {
       "title": "My Time at Sandrock",
@@ -18,8 +18,7 @@
       "link": "https://uberyeet.itch.io/potion-hut",
       "category": "Game",
       "expiryDate": "2026-12-20T18:30:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
-      "verificationStatus": "cached-after-provider-error"
+      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png"
     },
     {
       "title": "PAPERENTS",
@@ -29,16 +28,6 @@
       "category": "Game",
       "expiryDate": "2027-06-29T20:28:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
-      "title": "Donut Killer",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://imranaziz.itch.io/donutkiller",
-      "category": "Game",
-      "expiryDate": "2027-01-01T19:52:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg",
-      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "MOLOKAUST",
@@ -53,32 +42,14 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "THE MIDNIGHT BUS",
+      "title": "Donut Killer",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "link": "https://imranaziz.itch.io/donutkiller",
       "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "expiryDate": "2027-01-01T19:52:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg",
       "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Will Glow the Wisp",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://parttimeindie.itch.io/will-glow-the-wisp",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwMTk3NjIucG5n/315x250%23c/ldPxn1.png"
-    },
-    {
-      "title": "Solace Inc.",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
       "title": "Fear Assessment",
@@ -90,13 +61,42 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
     },
     {
+      "title": "Solace Inc.",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/solace-inc",
+      "category": "Game",
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "THE MIDNIGHT BUS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "category": "Game",
+      "expiryDate": "2026-12-31T20:40:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+    },
+    {
+      "title": "Will Glow the Wisp",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwMTk3NjIucG5n/315x250%23c/ldPxn1.png"
+    },
+    {
       "title": "Night Clerk",
       "platform": "Itch.io",
       "originalPrice": "N/A",
       "link": "https://grantrimi.itch.io/night-clerk",
       "category": "Game",
       "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Ungrateful Birds: No Good Deed",
@@ -105,8 +105,7 @@
       "link": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
       "category": "Game",
       "expiryDate": "2027-01-15T07:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif",
-      "verificationStatus": "cached-after-provider-error"
+      "imageUrl": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif"
     },
     {
       "title": "Pinkie Pie's Cupcake Party",
@@ -135,18 +134,31 @@
       "link": "https://worsteventgames.itch.io/cherophobia",
       "category": "Game",
       "expiryDate": "2026-12-25T14:19:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg",
-      "verificationStatus": "cached-after-provider-error"
+      "imageUrl": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg"
     },
     {
-      "title": "Gyossait Deluxe Edition",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
+      "title": "Circle Empires",
+      "platform": "GOG",
+      "originalPrice": "$8.99",
+      "link": "https://www.gog.com/en/game/circle_empires",
       "category": "Game",
-      "expiryDate": "2027-01-04T21:44:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1hZ2UvNjM0Mi8yMzc4OC5wbmc=/315x250%23c/C4l8wq.png",
-      "verificationStatus": "cached-after-provider-error"
+      "expiryDate": "2026-12-21T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b253db08cc1f.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
+      "requirements": "1. Click the button to visit the giveaway page\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\n3. Scroll down until you find the game banner.\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game."
+    },
+    {
+      "title": "Breathedge",
+      "platform": "Fanatical",
+      "originalPrice": "$24.99",
+      "link": "https://www.fanatical.com/en/game/breathedge",
+      "category": "Game",
+      "expiryDate": "2026-12-19T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
+      "requirements": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key."
     },
     {
       "title": "The Dark Meadow",
@@ -219,6 +231,16 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Gyossait Deluxe Edition",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
+      "category": "Game",
+      "expiryDate": "2027-01-04T21:44:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1hZ2UvNjM0Mi8yMzc4OC5wbmc=/315x250%23c/C4l8wq.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "NIGHTBELL",
