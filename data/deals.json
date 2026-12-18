@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T01:52:59.130Z",
+  "lastUpdated": "2026-12-18T07:34:47.994Z",
   "deals": [
     {
       "title": "My Time at Sandrock",
@@ -18,7 +18,17 @@
       "link": "https://uberyeet.itch.io/potion-hut",
       "category": "Game",
       "expiryDate": "2026-12-20T18:30:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
     },
     {
       "title": "Donut Killer",
@@ -27,7 +37,8 @@
       "link": "https://imranaziz.itch.io/donutkiller",
       "category": "Game",
       "expiryDate": "2027-01-01T19:52:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg"
+      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "MOLOKAUST",
@@ -48,7 +59,8 @@
       "link": "https://itandfeel.itch.io/the-midnight-bus",
       "category": "Game",
       "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Will Glow the Wisp",
@@ -60,40 +72,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIwMTk3NjIucG5n/315x250%23c/ldPxn1.png"
     },
     {
-      "title": "Pinkie Pie's Cupcake Party",
+      "title": "Solace Inc.",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
+      "link": "https://aplovestudio.itch.io/solace-inc",
       "category": "Game",
-      "expiryDate": "2027-01-10T00:56:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI3MjY0ODcucG5n/315x250%23c/4HW8jH.png"
-    },
-    {
-      "title": "Ungrateful Birds: No Good Deed",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
-      "category": "Game",
-      "expiryDate": "2027-01-15T07:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif"
-    },
-    {
-      "title": "Phobolis - Alpha Test",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://enkida-iva.itch.io/phobolis",
-      "category": "Game",
-      "expiryDate": "2027-01-04T21:44:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzEwNDE5NzI0LnBuZw==/315x250%23c/6C7l%2Bq.png"
-    },
-    {
-      "title": "NIGHTBELL",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://truegamesstudio.itch.io/nightbell",
-      "category": "Game",
-      "expiryDate": "2026-12-31T14:57:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI0OTMzODg3LnBuZw==/315x250%23c/iJbE6Y.png"
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
       "title": "Fear Assessment",
@@ -105,13 +90,43 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
     },
     {
-      "title": "Gyossait Deluxe Edition",
+      "title": "Night Clerk",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
+      "link": "https://grantrimi.itch.io/night-clerk",
+      "category": "Game",
+      "expiryDate": "2026-12-31T06:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+    },
+    {
+      "title": "Ungrateful Birds: No Good Deed",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
+      "category": "Game",
+      "expiryDate": "2027-01-15T07:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Pinkie Pie's Cupcake Party",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
+      "category": "Game",
+      "expiryDate": "2027-01-10T00:56:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI3MjY0ODcucG5n/315x250%23c/4HW8jH.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Phobolis - Alpha Test",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://enkida-iva.itch.io/phobolis",
       "category": "Game",
       "expiryDate": "2027-01-04T21:44:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1hZ2UvNjM0Mi8yMzc4OC5wbmc=/315x250%23c/C4l8wq.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzEwNDE5NzI0LnBuZw==/315x250%23c/6C7l%2Bq.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Cherophobia",
@@ -120,25 +135,18 @@
       "link": "https://worsteventgames.itch.io/cherophobia",
       "category": "Game",
       "expiryDate": "2026-12-25T14:19:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg"
+      "imageUrl": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
-      "title": "NULLSLEEP",
+      "title": "Gyossait Deluxe Edition",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://obsessiondev.itch.io/nullsleep",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMxMzQwODcwLnBuZw==/315x250%23c/8ZJ87m.png"
-    },
-    {
-      "title": "In The Kingdom",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://enkida-iva.itch.io/in-the-kingdom",
+      "link": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
       "category": "Game",
       "expiryDate": "2027-01-04T21:44:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1hZ2UvODU1Ny8yMzgzMy5wbmc=/315x250%23c/nY1cLc.png"
+      "imageUrl": "https://img.itch.zone/aW1hZ2UvNjM0Mi8yMzc4OC5wbmc=/315x250%23c/C4l8wq.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "The Dark Meadow",
@@ -211,6 +219,36 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "NIGHTBELL",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://truegamesstudio.itch.io/nightbell",
+      "category": "Game",
+      "expiryDate": "2026-12-31T14:57:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI0OTMzODg3LnBuZw==/315x250%23c/iJbE6Y.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "NULLSLEEP",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://obsessiondev.itch.io/nullsleep",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMxMzQwODcwLnBuZw==/315x250%23c/8ZJ87m.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "In The Kingdom",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://enkida-iva.itch.io/in-the-kingdom",
+      "category": "Game",
+      "expiryDate": "2027-01-04T21:44:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1hZ2UvODU1Ny8yMzgzMy5wbmc=/315x250%23c/nY1cLc.png",
+      "verificationStatus": "cached-after-provider-error"
     }
   ]
 }
