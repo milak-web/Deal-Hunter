@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T01:52:36.535Z",
+  "lastUpdated": "2026-12-19T07:16:17.729Z",
   "deals": [
     {
       "title": "PlateUp!",
@@ -10,33 +10,6 @@
       "startDate": "2026-12-18T16:00:00.000Z",
       "expiryDate": "2026-12-19T16:00:00.000Z",
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png"
-    },
-    {
-      "title": "Potion Hut",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://uberyeet.itch.io/potion-hut",
-      "category": "Game",
-      "expiryDate": "2026-12-20T18:30:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png"
-    },
-    {
-      "title": "Fear Assessment",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://alexander-wiseman.itch.io/fear-assessment",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
-    },
-    {
-      "title": "PAPERENTS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hell0-dirtty-games.itch.io/paperents",
-      "category": "Game",
-      "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
     },
     {
       "title": "Solace Inc.",
@@ -60,6 +33,16 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
+      "title": "THE MIDNIGHT BUS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "category": "Game",
+      "expiryDate": "2026-12-31T20:40:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
       "title": "Donut Killer",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -67,6 +50,33 @@
       "category": "Game",
       "expiryDate": "2027-01-01T19:52:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg"
+    },
+    {
+      "title": "Night Clerk",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://grantrimi.itch.io/night-clerk",
+      "category": "Game",
+      "expiryDate": "2026-12-31T06:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+    },
+    {
+      "title": "Will Glow the Wisp",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwMTk3NjIucG5n/315x250%23c/ldPxn1.png"
+    },
+    {
+      "title": "Pinkie Pie's Cupcake Party",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
+      "category": "Game",
+      "expiryDate": "2027-01-10T00:56:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI3MjY0ODcucG5n/315x250%23c/4HW8jH.png"
     },
     {
       "title": "Vampire Party",
@@ -141,18 +151,6 @@
       "requirements": "1. Click the button to visit the giveaway page.\n2. Login into your Epic Games Store account.\n3. Click the button to add the game to your library"
     },
     {
-      "title": "Will Glow the Wisp (itchio)",
-      "platform": "Itch.io",
-      "originalPrice": "$2.99",
-      "link": "https://parttimeindie.itch.io/will-glow-the-wisp",
-      "category": "Game",
-      "expiryDate": "2027-01-05T23:59:59.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
-      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
-    },
-    {
       "title": "PInlody Midnight Gold",
       "platform": "Epic Games",
       "originalPrice": "$4.99",
@@ -189,23 +187,33 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "THE MIDNIGHT BUS",
+      "title": "Potion Hut",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "link": "https://uberyeet.itch.io/potion-hut",
       "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "expiryDate": "2026-12-20T18:30:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
-      "title": "Night Clerk",
+      "title": "Fear Assessment",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://grantrimi.itch.io/night-clerk",
+      "link": "https://alexander-wiseman.itch.io/fear-assessment",
       "category": "Game",
-      "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg",
       "verificationStatus": "cached-after-provider-error"
     },
     {
@@ -216,16 +224,6 @@
       "category": "Game",
       "expiryDate": "2027-01-15T07:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Pinkie Pie's Cupcake Party",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
-      "category": "Game",
-      "expiryDate": "2027-01-10T00:56:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI3MjY0ODcucG5n/315x250%23c/4HW8jH.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
