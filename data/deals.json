@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:45:22.375Z",
+  "lastUpdated": "2026-12-19T23:40:01.887Z",
   "deals": [
     {
       "title": "1000xRESIST",
@@ -12,61 +12,26 @@
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg"
     },
     {
-      "title": "Potion Hut",
+      "title": "Solace Inc.",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://uberyeet.itch.io/potion-hut",
-      "category": "Game",
-      "expiryDate": "2026-12-20T18:30:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Fear Assessment",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://alexander-wiseman.itch.io/fear-assessment",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "PAPERENTS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hell0-dirtty-games.itch.io/paperents",
-      "category": "Game",
-      "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
-      "title": "THE MIDNIGHT BUS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
-      "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Night Clerk",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://grantrimi.itch.io/night-clerk",
-      "category": "Game",
-      "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
-    },
-    {
-      "title": "Aestheta",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/aestheta",
+      "link": "https://aplovestudio.itch.io/solace-inc",
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "MOLOKAUST",
+      "platform": "Itch.io",
+      "originalPrice": "$10.00",
+      "link": "https://elp3luca.itch.io/molokaust",
+      "category": "Game",
+      "expiryDate": "2026-12-20T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
       "title": "Vampire Party",
@@ -177,25 +142,63 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "MOLOKAUST",
-      "platform": "Itch.io",
-      "originalPrice": "$10.00",
-      "link": "https://elp3luca.itch.io/molokaust",
-      "category": "Game",
-      "expiryDate": "2026-12-20T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
-    },
-    {
-      "title": "Solace Inc.",
+      "title": "Potion Hut",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
+      "link": "https://uberyeet.itch.io/potion-hut",
+      "category": "Game",
+      "expiryDate": "2026-12-20T18:30:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Fear Assessment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://alexander-wiseman.itch.io/fear-assessment",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "THE MIDNIGHT BUS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "category": "Game",
+      "expiryDate": "2026-12-31T20:40:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Night Clerk",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://grantrimi.itch.io/night-clerk",
+      "category": "Game",
+      "expiryDate": "2026-12-31T06:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Aestheta",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/aestheta",
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
