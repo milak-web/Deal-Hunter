@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:46:07.770Z",
+  "lastUpdated": "2026-12-19T20:45:22.375Z",
   "deals": [
     {
       "title": "1000xRESIST",
@@ -18,7 +18,8 @@
       "link": "https://uberyeet.itch.io/potion-hut",
       "category": "Game",
       "expiryDate": "2026-12-20T18:30:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Fear Assessment",
@@ -27,7 +28,8 @@
       "link": "https://alexander-wiseman.itch.io/fear-assessment",
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "PAPERENTS",
@@ -36,30 +38,7 @@
       "link": "https://hell0-dirtty-games.itch.io/paperents",
       "category": "Game",
       "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "Solace Inc.",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
-      "verificationStatus": "cached-after-provider-error"
-    },
-    {
-      "title": "MOLOKAUST",
-      "platform": "Itch.io",
-      "originalPrice": "$10.00",
-      "link": "https://elp3luca.itch.io/molokaust",
-      "category": "Game",
-      "expiryDate": "2026-12-20T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
     },
     {
       "title": "THE MIDNIGHT BUS",
@@ -68,7 +47,8 @@
       "link": "https://itandfeel.itch.io/the-midnight-bus",
       "category": "Game",
       "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Night Clerk",
@@ -80,13 +60,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
     },
     {
-      "title": "Donut Killer",
+      "title": "Aestheta",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://imranaziz.itch.io/donutkiller",
+      "link": "https://aplovestudio.itch.io/aestheta",
       "category": "Game",
-      "expiryDate": "2027-01-01T19:52:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg"
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
     },
     {
       "title": "Vampire Party",
@@ -194,20 +174,38 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "MOLOKAUST",
+      "platform": "Itch.io",
+      "originalPrice": "$10.00",
+      "link": "https://elp3luca.itch.io/molokaust",
+      "category": "Game",
+      "expiryDate": "2026-12-20T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Solace Inc.",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/solace-inc",
+      "category": "Game",
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
       "verificationStatus": "cached-after-provider-error"
     },
     {
-      "title": "Breathedge",
-      "platform": "Fanatical",
-      "originalPrice": "$24.99",
-      "link": "https://www.fanatical.com/en/game/breathedge",
+      "title": "Donut Killer",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://imranaziz.itch.io/donutkiller",
       "category": "Game",
-      "expiryDate": "2026-12-19T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
-      "requirements": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
+      "expiryDate": "2027-01-01T19:52:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg",
       "verificationStatus": "cached-after-provider-error"
     },
     {
