@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-19T13:27:24.870Z",
+  "lastUpdated": "2026-12-19T17:46:07.770Z",
   "deals": [
     {
-      "title": "PlateUp!",
+      "title": "1000xRESIST",
       "platform": "Epic Games",
       "originalPrice": "0",
-      "link": "https://store.epicgames.com/en-US/p/plateup-a99631",
+      "link": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
       "category": "Game",
-      "startDate": "2026-12-18T16:00:00.000Z",
-      "expiryDate": "2026-12-19T16:00:00.000Z",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png"
+      "startDate": "2026-12-19T16:00:00.000Z",
+      "expiryDate": "2026-12-20T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg"
     },
     {
       "title": "Potion Hut",
@@ -27,8 +27,7 @@
       "link": "https://alexander-wiseman.itch.io/fear-assessment",
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
-      "verificationStatus": "cached-after-provider-error"
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
     },
     {
       "title": "PAPERENTS",
@@ -47,7 +46,8 @@
       "link": "https://aplovestudio.itch.io/solace-inc",
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "MOLOKAUST",
@@ -71,15 +71,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
     },
     {
-      "title": "Donut Killer",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://imranaziz.itch.io/donutkiller",
-      "category": "Game",
-      "expiryDate": "2027-01-01T19:52:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg"
-    },
-    {
       "title": "Night Clerk",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -87,6 +78,15 @@
       "category": "Game",
       "expiryDate": "2026-12-31T06:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+    },
+    {
+      "title": "Donut Killer",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://imranaziz.itch.io/donutkiller",
+      "category": "Game",
+      "expiryDate": "2027-01-01T19:52:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzM0MDk4MjY0LmpwZWc=/315x250%23c/tl7ZI1.jpeg"
     },
     {
       "title": "Vampire Party",
@@ -111,18 +111,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
       "requirements": "1. Click the button to visit the giveaway page\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\n3. Scroll down until you find the game banner.\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game."
-    },
-    {
-      "title": "Breathedge",
-      "platform": "Fanatical",
-      "originalPrice": "$24.99",
-      "link": "https://www.fanatical.com/en/game/breathedge",
-      "category": "Game",
-      "expiryDate": "2026-12-19T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
-      "requirements": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key."
     },
     {
       "title": "The Dark Meadow",
@@ -206,7 +194,21 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Breathedge",
+      "platform": "Fanatical",
+      "originalPrice": "$24.99",
+      "link": "https://www.fanatical.com/en/game/breathedge",
+      "category": "Game",
+      "expiryDate": "2026-12-19T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
+      "requirements": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Pinkie Pie's Cupcake Party",
