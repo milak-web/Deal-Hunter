@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T01:44:33.647Z",
+  "lastUpdated": "2026-12-21T08:11:11.287Z",
   "deals": [
     {
       "title": "Graveyard Keeper",
@@ -10,33 +10,6 @@
       "startDate": "2026-12-20T16:00:00.000Z",
       "expiryDate": "2026-12-21T16:00:00.000Z",
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png"
-    },
-    {
-      "title": "Fear Assessment",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://alexander-wiseman.itch.io/fear-assessment",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
-    },
-    {
-      "title": "PAPERENTS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hell0-dirtty-games.itch.io/paperents",
-      "category": "Game",
-      "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
-      "title": "Solace Inc.",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
       "title": "Aestheta",
@@ -55,15 +28,6 @@
       "category": "Game",
       "expiryDate": "2026-12-31T20:40:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
-    },
-    {
-      "title": "Night Clerk",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://grantrimi.itch.io/night-clerk",
-      "category": "Game",
-      "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
     },
     {
       "title": "Circle Empires",
@@ -160,6 +124,46 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Fear Assessment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://alexander-wiseman.itch.io/fear-assessment",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Solace Inc.",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/solace-inc",
+      "category": "Game",
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png",
+      "verificationStatus": "cached-after-provider-error"
+    },
+    {
+      "title": "Night Clerk",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://grantrimi.itch.io/night-clerk",
+      "category": "Game",
+      "expiryDate": "2026-12-31T06:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png",
+      "verificationStatus": "cached-after-provider-error"
     }
   ]
 }
