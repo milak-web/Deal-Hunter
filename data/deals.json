@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:12:48.973Z",
+  "lastUpdated": "2026-12-22T15:10:43.520Z",
   "deals": [
     {
       "title": "Fear Assessment",
@@ -45,6 +45,15 @@
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
+    },
+    {
+      "title": "Night Clerk",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://grantrimi.itch.io/night-clerk",
+      "category": "Game",
+      "expiryDate": "2026-12-31T06:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
     },
     {
       "title": "The Dark Meadow",
