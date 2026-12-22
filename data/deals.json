@@ -1,6 +1,16 @@
 {
-  "lastUpdated": "2026-12-22T15:10:43.520Z",
+  "lastUpdated": "2026-12-22T20:55:50.106Z",
   "deals": [
+    {
+      "title": "Dungeon Clawler",
+      "platform": "Epic Games",
+      "originalPrice": "0",
+      "link": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
+      "category": "Game",
+      "startDate": "2026-12-22T16:00:00.000Z",
+      "expiryDate": "2026-12-23T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
+    },
     {
       "title": "Fear Assessment",
       "platform": "Itch.io",
@@ -45,15 +55,6 @@
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
-    },
-    {
-      "title": "Night Clerk",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://grantrimi.itch.io/night-clerk",
-      "category": "Game",
-      "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
     },
     {
       "title": "The Dark Meadow",
