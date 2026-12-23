@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T00:56:28.450Z",
+  "lastUpdated": "2026-12-23T06:50:29.027Z",
   "deals": [
     {
       "title": "Dungeon Clawler",
@@ -39,15 +39,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
-      "title": "MELISA",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://redcap-games.itch.io/melisa",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM0MTQ2NjY3LnBuZw==/315x250%23c/IpGjZf.png"
-    },
-    {
       "title": "Aestheta",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -64,6 +55,15 @@
       "category": "Game",
       "expiryDate": "2026-12-31T06:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+    },
+    {
+      "title": "THE MIDNIGHT BUS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "category": "Game",
+      "expiryDate": "2026-12-31T20:40:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
     },
     {
       "title": "The Dark Meadow",
