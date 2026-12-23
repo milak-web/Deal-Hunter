@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T06:50:29.027Z",
+  "lastUpdated": "2026-12-23T14:33:05.220Z",
   "deals": [
     {
       "title": "Dungeon Clawler",
@@ -19,6 +19,15 @@
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
+    },
+    {
+      "title": "That Christmas Night",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://redwolfstudios-deg.itch.io/that-christmas-night",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzM0NTk4MTg3LnBuZw==/315x250%23c/uetaYp.png"
     },
     {
       "title": "PAPERENTS",
@@ -55,15 +64,6 @@
       "category": "Game",
       "expiryDate": "2026-12-31T06:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
-    },
-    {
-      "title": "THE MIDNIGHT BUS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
-      "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
     },
     {
       "title": "The Dark Meadow",
