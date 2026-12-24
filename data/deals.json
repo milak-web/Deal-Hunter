@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:35:28.388Z",
+  "lastUpdated": "2026-12-24T06:56:10.361Z",
   "deals": [
     {
       "title": "Fortune Seller",
@@ -12,15 +12,6 @@
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
     },
     {
-      "title": "Fear Assessment",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://alexander-wiseman.itch.io/fear-assessment",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
-    },
-    {
       "title": "That Christmas Night",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -28,6 +19,15 @@
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzM0NTk4MTg3LnBuZw==/315x250%23c/uetaYp.png"
+    },
+    {
+      "title": "Fear Assessment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://alexander-wiseman.itch.io/fear-assessment",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif"
     },
     {
       "title": "Solace Inc.",
@@ -55,15 +55,6 @@
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
-    },
-    {
-      "title": "MELISA",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://redcap-games.itch.io/melisa",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM0MTQ2NjY3LnBuZw==/315x250%23c/IpGjZf.png"
     },
     {
       "title": "Night Clerk",
