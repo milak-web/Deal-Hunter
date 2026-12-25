@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T19:59:25.340Z",
+  "lastUpdated": "2026-12-25T23:46:19.323Z",
   "deals": [
     {
       "title": "DEATHLOOP",
@@ -66,13 +66,16 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
-      "title": "THE MIDNIGHT BUS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "title": "The Seven Enchantments",
+      "platform": "Epic Games",
+      "originalPrice": "$9.99",
+      "link": "https://store.epicgames.com/p/the-seven-enchantments-374db8",
       "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+      "expiryDate": "2026-12-29T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2ee6f83ade8.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "requirements": "1. Open the special Epic Games Store checkout link.\r\n2. Sign in to your Epic account.\r\n3. Then place the free order to add the game to your library.\r\n4. Make sure to claim it before December 29, 2026!"
     },
     {
       "title": "Memoria",
