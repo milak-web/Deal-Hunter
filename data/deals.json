@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T00:29:00.795Z",
+  "lastUpdated": "2026-12-25T06:46:45.159Z",
   "deals": [
     {
       "title": "Sea of Stars: Sunset Edition",
@@ -64,6 +64,15 @@
       "category": "Game",
       "expiryDate": "2026-12-31T20:40:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+    },
+    {
+      "title": "The Lost Apartment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://sdevscares.itch.io/the-lost-apartment",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
       "title": "Calico",
