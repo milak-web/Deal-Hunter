@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T23:46:19.323Z",
+  "lastUpdated": "2026-12-26T03:58:52.445Z",
   "deals": [
     {
       "title": "DEATHLOOP",
@@ -39,6 +39,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
+      "title": "Saga of the Moon Priestess",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
+      "category": "Game",
+      "expiryDate": "2026-12-26T04:59:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzEwNTAxMjY1LmdpZg==/315x250%23c/EZ9bVO.gif"
+    },
+    {
       "title": "PAPERENTS",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -46,6 +55,15 @@
       "category": "Game",
       "expiryDate": "2027-06-29T20:28:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
+    },
+    {
+      "title": "The Lost Apartment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://sdevscares.itch.io/the-lost-apartment",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
       "title": "Aestheta",
@@ -57,13 +75,55 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
     },
     {
-      "title": "The Lost Apartment",
+      "title": "Assassin at Crimson Keep",
+      "platform": "Itch.io",
+      "originalPrice": "$4.99",
+      "link": "https://shadowglass.itch.io/assassin-at-crimson-keep",
+      "category": "Game",
+      "expiryDate": "2027-01-05T23:59:59.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/62e41a3c35b09.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Hotdog Killer [Full Game]",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://sdevscares.itch.io/the-lost-apartment",
+      "link": "https://imranaziz.itch.io/hotdogkiller",
       "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
+      "expiryDate": null,
+      "imageUrl": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg"
+    },
+    {
+      "title": "THE MIDNIGHT BUS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://itandfeel.itch.io/the-midnight-bus",
+      "category": "Game",
+      "expiryDate": "2026-12-31T20:40:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+    },
+    {
+      "title": "Night Clerk",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://grantrimi.itch.io/night-clerk",
+      "category": "Game",
+      "expiryDate": "2026-12-31T06:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
+    },
+    {
+      "title": "Together After Dark",
+      "platform": "Epic Games",
+      "originalPrice": "$2.99",
+      "link": "https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0",
+      "category": "Game",
+      "expiryDate": "2027-01-02T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/69cafab460c8e.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library"
     },
     {
       "title": "The Seven Enchantments",
@@ -90,18 +150,6 @@
       "requirements": "1. Click the button to visit the giveaway page\r\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\r\n3. Scroll down until you find the game banner.\r\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game.\r\n5. Make sure to claim it before December 28, 2026!"
     },
     {
-      "title": "Hotdog Killer",
-      "platform": "Itch.io",
-      "originalPrice": "$3.50",
-      "link": "https://imranaziz.itch.io/hotdogkiller",
-      "category": "Game",
-      "expiryDate": "2027-01-01T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2e83d619786.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-      "requirements": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!"
-    },
-    {
       "title": "Labyrinthine Dreams",
       "platform": "Itch.io",
       "originalPrice": "$5.00",
@@ -112,18 +160,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
       "requirements": "1. Open the Labyrinthine Dreams page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
-    },
-    {
-      "title": "Saga of the Moon Priestess",
-      "platform": "Itch.io",
-      "originalPrice": "$5.99",
-      "link": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
-      "category": "Game",
-      "expiryDate": "2026-12-25T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/694d5a27e244c.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/saga-of-the-moon-priestess-itch-io-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
       "title": "What Happened to Squad 7",
@@ -186,18 +222,6 @@
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "Poubelle City",
-      "platform": "Itch.io",
-      "originalPrice": "$3.99",
-      "link": "https://rono-ok.itch.io/poubelle-city",
-      "category": "Game",
-      "expiryDate": "2026-12-25T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a9990ba771d1.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/poubelle-city-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
-    },
-    {
       "title": "Easy as Pi",
       "platform": "Itch.io",
       "originalPrice": "$3.14",
@@ -208,18 +232,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
       "requirements": "1. Open the Easy as Pi page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
-    },
-    {
-      "title": "Assassin at Crimson Keep",
-      "platform": "Itch.io",
-      "originalPrice": "$4.99",
-      "link": "https://shadowglass.itch.io/assassin-at-crimson-keep",
-      "category": "Game",
-      "expiryDate": "2027-01-05T23:59:59.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/62e41a3c35b09.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
     },
     {
       "title": "Liminal Space Holiday",
