@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T16:44:07.082Z",
+  "lastUpdated": "2026-12-26T20:35:21.819Z",
   "deals": [
     {
       "title": "UNBEATABLE",
@@ -57,15 +57,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
-      "title": "Aestheta",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/aestheta",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
-    },
-    {
       "title": "Assassin at Crimson Keep",
       "platform": "Itch.io",
       "originalPrice": "$4.99",
@@ -78,6 +69,15 @@
       "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
     },
     {
+      "title": "Aestheta",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/aestheta",
+      "category": "Game",
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
+    },
+    {
       "title": "Hotdog Killer [Full Game]",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -85,15 +85,6 @@
       "category": "Game",
       "expiryDate": "2027-01-01T19:52:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg"
-    },
-    {
-      "title": "Night Clerk",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://grantrimi.itch.io/night-clerk",
-      "category": "Game",
-      "expiryDate": "2026-12-31T06:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png"
     },
     {
       "title": "THE MIDNIGHT BUS",
