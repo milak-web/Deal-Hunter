@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T03:58:52.445Z",
+  "lastUpdated": "2026-12-26T10:50:39.499Z",
   "deals": [
     {
       "title": "DEATHLOOP",
@@ -37,15 +37,6 @@
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
-    },
-    {
-      "title": "Saga of the Moon Priestess",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
-      "category": "Game",
-      "expiryDate": "2026-12-26T04:59:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzEwNTAxMjY1LmdpZg==/315x250%23c/EZ9bVO.gif"
     },
     {
       "title": "PAPERENTS",
@@ -92,17 +83,8 @@
       "originalPrice": "N/A",
       "link": "https://imranaziz.itch.io/hotdogkiller",
       "category": "Game",
-      "expiryDate": null,
+      "expiryDate": "2027-01-01T19:52:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg"
-    },
-    {
-      "title": "THE MIDNIGHT BUS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
-      "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
     },
     {
       "title": "Night Clerk",
