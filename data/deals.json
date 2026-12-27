@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T06:12:48.339Z",
+  "lastUpdated": "2026-12-27T13:46:10.902Z",
   "deals": [
     {
       "title": "UNBEATABLE",
@@ -96,18 +96,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzI3NzExNzE0LnBuZw==/315x250%23c/Zzt6vC.png"
     },
     {
-      "title": "NIGHTBELL",
-      "platform": "Itch.io",
-      "originalPrice": "$3.99",
-      "link": "https://truegamesstudio.itch.io/nightbell",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
-    },
-    {
       "title": "Together After Dark",
       "platform": "Epic Games",
       "originalPrice": "$2.99",
@@ -178,6 +166,18 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/calico-mobile-giveaway",
       "requirements": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!"
+    },
+    {
+      "title": "NIGHTBELL",
+      "platform": "Itch.io",
+      "originalPrice": "$3.99",
+      "link": "https://truegamesstudio.itch.io/nightbell",
+      "category": "Game",
+      "expiryDate": "2026-12-31T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
     },
     {
       "title": "Liminal Lane",
