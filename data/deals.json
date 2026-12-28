@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T22:43:51.516Z",
+  "lastUpdated": "2026-12-28T02:33:57.235Z",
   "deals": [
     {
       "title": "Monument Valley 3",
@@ -30,15 +30,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzM0NTk4MTg3LnBuZw==/315x250%23c/uetaYp.png"
     },
     {
-      "title": "Solace Inc.",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
-    },
-    {
       "title": "Assassin at Crimson Keep",
       "platform": "Itch.io",
       "originalPrice": "$4.99",
@@ -49,6 +40,15 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
       "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Solace Inc.",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://aplovestudio.itch.io/solace-inc",
+      "category": "Game",
+      "expiryDate": "2027-01-05T22:03:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
       "title": "PAPERENTS",
@@ -94,6 +94,30 @@
       "category": "Game",
       "expiryDate": "2027-01-01T19:52:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg"
+    },
+    {
+      "title": "NIGHTBELL",
+      "platform": "Itch.io",
+      "originalPrice": "$3.99",
+      "link": "https://truegamesstudio.itch.io/nightbell",
+      "category": "Game",
+      "expiryDate": "2026-12-31T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Two Skateboards Driving Simulator",
+      "platform": "Epic Games",
+      "originalPrice": "$1.79",
+      "link": "https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f",
+      "category": "Game",
+      "expiryDate": "2027-01-10T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b319c067c7f12.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
+      "requirements": "1. Open the Two Skateboards Driving Simulator page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click Get and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 10, 2027!"
     },
     {
       "title": "Together After Dark",
@@ -166,18 +190,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/calico-mobile-giveaway",
       "requirements": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!"
-    },
-    {
-      "title": "NIGHTBELL",
-      "platform": "Itch.io",
-      "originalPrice": "$3.99",
-      "link": "https://truegamesstudio.itch.io/nightbell",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
     },
     {
       "title": "Liminal Lane",
