@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-28T10:40:42.530Z",
+  "lastUpdated": "2026-12-28T21:17:01.187Z",
   "deals": [
     {
-      "title": "Monument Valley 3",
+      "title": "Alien: Isolation",
       "platform": "Epic Games",
       "originalPrice": "0",
-      "link": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642",
+      "link": "https://store.epicgames.com/en-US/p/alien-isolation",
       "category": "Game",
-      "startDate": "2026-12-27T16:00:00.000Z",
-      "expiryDate": "2026-12-28T16:00:00.000Z",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
+      "startDate": "2026-12-28T16:00:00.000Z",
+      "expiryDate": "2026-12-29T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg"
     },
     {
       "title": "Fear Assessment",
@@ -42,15 +42,6 @@
       "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
     },
     {
-      "title": "Solace Inc.",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/solace-inc",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
-    },
-    {
       "title": "PAPERENTS",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -58,15 +49,6 @@
       "category": "Game",
       "expiryDate": "2027-06-29T20:28:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
-      "title": "The Lost Apartment",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://sdevscares.itch.io/the-lost-apartment",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
       "title": "Aestheta",
@@ -78,6 +60,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
     },
     {
+      "title": "The Lost Apartment",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://sdevscares.itch.io/the-lost-apartment",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
+    },
+    {
       "title": "DIRE ECHO",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -87,13 +78,13 @@
       "imageUrl": "https://img.itch.zone/aW1nLzI3NzExNzE0LnBuZw==/315x250%23c/Zzt6vC.png"
     },
     {
-      "title": "Hotdog Killer [Full Game]",
+      "title": "Rotten",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://imranaziz.itch.io/hotdogkiller",
+      "link": "https://redwolfstudios-deg.itch.io/rotten",
       "category": "Game",
-      "expiryDate": "2027-01-01T19:52:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg"
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
     },
     {
       "title": "Two Skateboards Driving Simulator",
@@ -132,16 +123,16 @@
       "requirements": "1. Open the special Epic Games Store checkout link.\r\n2. Sign in to your Epic account.\r\n3. Then place the free order to add the game to your library.\r\n4. Make sure to claim it before December 29, 2026!"
     },
     {
-      "title": "Memoria",
-      "platform": "GOG",
-      "originalPrice": "$19.99",
-      "link": "https://www.gog.com/en/game/memoria",
+      "title": "Hotdog Killer",
+      "platform": "Itch.io",
+      "originalPrice": "$3.50",
+      "link": "https://imranaziz.itch.io/hotdogkiller",
       "category": "Game",
-      "expiryDate": "2026-12-28T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2e7f484d570.jpg",
+      "expiryDate": "2027-01-01T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2e83d619786.jpg",
       "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/memoria-gog-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page\r\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\r\n3. Scroll down until you find the game banner.\r\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game.\r\n5. Make sure to claim it before December 28, 2026!"
+      "sourceUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
+      "requirements": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!"
     },
     {
       "title": "Labyrinthine Dreams",
