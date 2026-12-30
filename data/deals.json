@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T00:54:38.778Z",
+  "lastUpdated": "2026-12-30T07:30:40.605Z",
   "deals": [
     {
       "title": "The Survivalists",
@@ -30,6 +30,24 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
+      "title": "DIRE ECHO",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://truegamesstudio.itch.io/dire-echo",
+      "category": "Game",
+      "expiryDate": "2026-12-31T14:57:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI3NzExNzE0LnBuZw==/315x250%23c/Zzt6vC.png"
+    },
+    {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
+    },
+    {
       "title": "Assassin at Crimson Keep",
       "platform": "Itch.io",
       "originalPrice": "$4.99",
@@ -42,15 +60,6 @@
       "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
     },
     {
-      "title": "PAPERENTS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hell0-dirtty-games.itch.io/paperents",
-      "category": "Game",
-      "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
       "title": "Aestheta",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -60,15 +69,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
     },
     {
-      "title": "DIRE ECHO",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://truegamesstudio.itch.io/dire-echo",
-      "category": "Game",
-      "expiryDate": "2026-12-31T14:57:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI3NzExNzE0LnBuZw==/315x250%23c/Zzt6vC.png"
-    },
-    {
       "title": "The Lost Apartment",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -76,15 +76,6 @@
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
-    },
-    {
-      "title": "Rotten",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://redwolfstudios-deg.itch.io/rotten",
-      "category": "Game",
-      "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
     },
     {
       "title": "NIGHTBELL",
@@ -99,13 +90,13 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "Slasher Circus",
+      "title": "Rotten",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://redwolfstudios-deg.itch.io/slasher-circus",
+      "link": "https://redwolfstudios-deg.itch.io/rotten",
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMxODY1MjYwLnBuZw==/315x250%23c/IC%2Ff5K.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
     },
     {
       "title": "Two Skateboards Driving Simulator",
