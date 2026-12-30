@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T19:27:49.083Z",
+  "lastUpdated": "2026-12-30T00:54:38.778Z",
   "deals": [
     {
       "title": "The Survivalists",
@@ -78,6 +78,15 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
+      "title": "Rotten",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://redwolfstudios-deg.itch.io/rotten",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
+    },
+    {
       "title": "NIGHTBELL",
       "platform": "Itch.io",
       "originalPrice": "$3.99",
@@ -90,31 +99,13 @@
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
     },
     {
-      "title": "Rotten",
+      "title": "Slasher Circus",
       "platform": "Itch.io",
       "originalPrice": "N/A",
-      "link": "https://redwolfstudios-deg.itch.io/rotten",
+      "link": "https://redwolfstudios-deg.itch.io/slasher-circus",
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
-    },
-    {
-      "title": "Buckler 2",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://aplovestudio.itch.io/buckler2",
-      "category": "Game",
-      "expiryDate": "2027-01-05T22:03:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzMwNzkyODAuZ2lm/315x250%23c/oQgAEp.gif"
-    },
-    {
-      "title": "THE MIDNIGHT BUS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://itandfeel.itch.io/the-midnight-bus",
-      "category": "Game",
-      "expiryDate": "2026-12-31T20:40:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzE2NzQ5ODExLnBuZw==/315x250%23c/BXy8h%2F.png"
+      "imageUrl": "https://img.itch.zone/aW1nLzMxODY1MjYwLnBuZw==/315x250%23c/IC%2Ff5K.png"
     },
     {
       "title": "Two Skateboards Driving Simulator",
@@ -139,18 +130,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library"
-    },
-    {
-      "title": "The Seven Enchantments",
-      "platform": "Epic Games",
-      "originalPrice": "$9.99",
-      "link": "https://store.epicgames.com/p/the-seven-enchantments-374db8",
-      "category": "Game",
-      "expiryDate": "2026-12-29T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2ee6f83ade8.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
-      "requirements": "1. Open the special Epic Games Store checkout link.\r\n2. Sign in to your Epic account.\r\n3. Then place the free order to add the game to your library.\r\n4. Make sure to claim it before December 29, 2026!"
     },
     {
       "title": "Hotdog Killer",
