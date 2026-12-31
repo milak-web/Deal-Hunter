@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T21:44:46.800Z",
+  "lastUpdated": "2026-12-31T02:04:37.707Z",
   "deals": [
     {
       "title": "Another Crab's Treasure",
@@ -10,15 +10,6 @@
       "startDate": "2026-12-30T16:00:00.000Z",
       "expiryDate": "2026-12-31T16:00:00.000Z",
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
-    },
-    {
-      "title": "Nachtbahn",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://motatodev.itch.io/nachtbahn",
-      "category": "Game",
-      "expiryDate": "2026-12-30T22:00:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzM1MzU1NDcxLmpwZw==/315x250%23c/Xv2V4U.jpg"
     },
     {
       "title": "Fear Assessment",
@@ -66,7 +57,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/62e41a3c35b09.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
+      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "The Lost Apartment",
@@ -85,6 +77,19 @@
       "category": "Game",
       "expiryDate": "2027-01-05T22:03:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIxNTI5NTg3LnBuZw==/315x250%23c/cjkYNf.png"
+    },
+    {
+      "title": "NIGHTBELL",
+      "platform": "Itch.io",
+      "originalPrice": "$3.99",
+      "link": "https://truegamesstudio.itch.io/nightbell",
+      "category": "Game",
+      "expiryDate": "2026-12-31T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Anna's Quest",
@@ -132,7 +137,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b2e83d619786.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-      "requirements": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!"
+      "requirements": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Labyrinthine Dreams",
@@ -156,7 +162,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b2e829d24553.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
-      "requirements": "1. Open the What Happened to Squad 7 page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
+      "requirements": "1. Open the What Happened to Squad 7 page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Calico",
@@ -171,18 +178,6 @@
       "requirements": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!"
     },
     {
-      "title": "NIGHTBELL",
-      "platform": "Itch.io",
-      "originalPrice": "$3.99",
-      "link": "https://truegamesstudio.itch.io/nightbell",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
-    },
-    {
       "title": "Liminal Lane",
       "platform": "Itch.io",
       "originalPrice": "$1.99",
@@ -192,7 +187,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/69fe517a04b6a.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Easy as Pi",
@@ -204,7 +200,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b2e80da49f74.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
-      "requirements": "1. Open the Easy as Pi page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
+      "requirements": "1. Open the Easy as Pi page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Liminal Space Holiday",
@@ -216,7 +213,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6aa2ad0a69420.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Madness Inside",
@@ -228,7 +226,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/67c76007697b3.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "The Lost Painter (itchio)",
@@ -240,7 +239,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/69e7686e9561b.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Maze Burrow",
@@ -252,7 +252,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/69299d3b3bc10.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
+      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "Courier of the Dead",
@@ -288,7 +289,8 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
-      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
+      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game.",
+      "verificationStatus": "cached-after-provider-error"
     },
     {
       "title": "PInlody Midnight Gold",
