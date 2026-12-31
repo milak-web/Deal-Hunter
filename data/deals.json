@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-31T09:40:48.053Z",
+  "lastUpdated": "2026-12-31T17:38:25.441Z",
   "deals": [
     {
-      "title": "Another Crab's Treasure",
+      "title": "PAYDAY 3",
       "platform": "Epic Games",
       "originalPrice": "0",
-      "link": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
+      "link": "https://store.epicgames.com/en-US/p/payday-3",
       "category": "Game",
-      "startDate": "2026-12-30T16:00:00.000Z",
-      "expiryDate": "2026-12-31T16:00:00.000Z",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
+      "startDate": "2026-12-31T16:00:00.000Z",
+      "expiryDate": "2027-01-07T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg"
     },
     {
       "title": "Fear Assessment",
@@ -30,24 +30,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
-      "title": "DIRE ECHO",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://truegamesstudio.itch.io/dire-echo",
-      "category": "Game",
-      "expiryDate": "2026-12-31T14:57:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzI3NzExNzE0LnBuZw==/315x250%23c/Zzt6vC.png"
-    },
-    {
-      "title": "PAPERENTS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hell0-dirtty-games.itch.io/paperents",
-      "category": "Game",
-      "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
       "title": "Assassin at Crimson Keep",
       "platform": "Itch.io",
       "originalPrice": "$4.99",
@@ -60,6 +42,15 @@
       "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
     },
     {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
+    },
+    {
       "title": "The Lost Apartment",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -67,6 +58,18 @@
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
+    },
+    {
+      "title": "Mark of the Deep",
+      "platform": "Mobile",
+      "originalPrice": "$19.99",
+      "link": "https://store.epicgames.com/mobile?lang=en-US",
+      "category": "Mobile",
+      "expiryDate": "2027-01-07T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b3683c6f3c55.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "requirements": "1. Open the Mark of the Deep page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 7!"
     },
     {
       "title": "Anna's Quest",
@@ -141,18 +144,6 @@
       "requirements": "1. Open the What Happened to Squad 7 page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
     },
     {
-      "title": "Calico",
-      "platform": "Mobile",
-      "originalPrice": "$11.99",
-      "link": "https://store.epicgames.com/mobile?lang=en-US",
-      "category": "Mobile",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2d4400c38b7.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/calico-mobile-giveaway",
-      "requirements": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!"
-    },
-    {
       "title": "NIGHTBELL",
       "platform": "Itch.io",
       "originalPrice": "$3.99",
@@ -162,6 +153,18 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Dire Echo (itchio)",
+      "platform": "Itch.io",
+      "originalPrice": "$5.99",
+      "link": "https://truegamesstudio.itch.io/dire-echo",
+      "category": "Game",
+      "expiryDate": "2026-12-31T23:59:00.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6a27eafa35794.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
     },
     {
