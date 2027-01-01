@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T22:59:27.723Z",
+  "lastUpdated": "2027-01-01T03:36:36.174Z",
   "deals": [
     {
       "title": "PAYDAY 3",
@@ -30,18 +30,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzMwNTcxMzUyLnBuZw==/315x250%23c/qqiPP3.png"
     },
     {
-      "title": "Assassin at Crimson Keep",
-      "platform": "Itch.io",
-      "originalPrice": "$4.99",
-      "link": "https://shadowglass.itch.io/assassin-at-crimson-keep",
-      "category": "Game",
-      "expiryDate": "2027-01-05T23:59:59.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/62e41a3c35b09.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
-    },
-    {
       "title": "PAPERENTS",
       "platform": "Itch.io",
       "originalPrice": "N/A",
@@ -58,6 +46,27 @@
       "category": "Game",
       "expiryDate": "2027-01-05T18:00:00.000Z",
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
+    },
+    {
+      "title": "Assassin at Crimson Keep",
+      "platform": "Itch.io",
+      "originalPrice": "$4.99",
+      "link": "https://shadowglass.itch.io/assassin-at-crimson-keep",
+      "category": "Game",
+      "expiryDate": "2027-01-05T23:59:59.000Z",
+      "imageUrl": "https://www.gamerpower.com/offers/1/62e41a3c35b09.jpg",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "Hotdog Killer [Full Game]",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://imranaziz.itch.io/hotdogkiller",
+      "category": "Game",
+      "expiryDate": "2027-01-01T19:52:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg"
     },
     {
       "title": "Mark of the Deep",
@@ -108,18 +117,6 @@
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library"
     },
     {
-      "title": "Hotdog Killer",
-      "platform": "Itch.io",
-      "originalPrice": "$3.50",
-      "link": "https://imranaziz.itch.io/hotdogkiller",
-      "category": "Game",
-      "expiryDate": "2027-01-01T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2e83d619786.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-      "requirements": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!"
-    },
-    {
       "title": "Labyrinthine Dreams",
       "platform": "Itch.io",
       "originalPrice": "$5.00",
@@ -142,30 +139,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
       "requirements": "1. Open the What Happened to Squad 7 page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
-    },
-    {
-      "title": "NIGHTBELL",
-      "platform": "Itch.io",
-      "originalPrice": "$3.99",
-      "link": "https://truegamesstudio.itch.io/nightbell",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a456f543d3c9.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
-    },
-    {
-      "title": "Dire Echo (itchio)",
-      "platform": "Itch.io",
-      "originalPrice": "$5.99",
-      "link": "https://truegamesstudio.itch.io/dire-echo",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a27eafa35794.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\n2. Click the button \"Download or Claim\" before the offer expires.\n3. Login into your itch.io account to access the game."
     },
     {
       "title": "Liminal Lane",
@@ -209,7 +182,7 @@
       "originalPrice": "$6.99",
       "link": "https://zv-games.itch.io/madness-inside",
       "category": "Game",
-      "expiryDate": "2026-12-31T23:59:59.000Z",
+      "expiryDate": "2027-12-31T23:59:59.000Z",
       "imageUrl": "https://www.gamerpower.com/offers/1/67c76007697b3.jpg",
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
@@ -252,18 +225,6 @@
       "requirements": "1. Open the Courier of the Dead page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 3, 2027!"
     },
     {
-      "title": "Bunnyhop",
-      "platform": "Epic Games",
-      "originalPrice": "$4.99",
-      "link": "https://store.epicgames.com/p/bunnyhop-a179fb",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b207153c5fa5.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\n2. Login into your Epic Games Store account.\n3. Click the button to add the game to your library"
-    },
-    {
       "title": "Will Glow the Wisp (itchio)",
       "platform": "Itch.io",
       "originalPrice": "$2.99",
@@ -298,18 +259,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library"
-    },
-    {
-      "title": "Rulebound",
-      "platform": "Itch.io",
-      "originalPrice": "$6.99",
-      "link": "https://garagemonke.itch.io/rulebound",
-      "category": "Game",
-      "expiryDate": "2026-12-31T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     }
   ]
 }
