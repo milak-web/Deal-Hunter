@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T20:12:33.641Z",
+  "lastUpdated": "2027-01-02T01:23:50.540Z",
   "deals": [
     {
       "title": "PAYDAY 3",
@@ -39,15 +39,6 @@
       "imageUrl": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png"
     },
     {
-      "title": "PAPERENTS",
-      "platform": "Itch.io",
-      "originalPrice": "N/A",
-      "link": "https://hell0-dirtty-games.itch.io/paperents",
-      "category": "Game",
-      "expiryDate": "2027-06-29T20:28:00.000Z",
-      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
-    },
-    {
       "title": "Assassin at Crimson Keep",
       "platform": "Itch.io",
       "originalPrice": "$4.99",
@@ -58,6 +49,24 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
       "requirements": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game."
+    },
+    {
+      "title": "PAPERENTS",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://hell0-dirtty-games.itch.io/paperents",
+      "category": "Game",
+      "expiryDate": "2027-06-29T20:28:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg"
+    },
+    {
+      "title": "Rotten",
+      "platform": "Itch.io",
+      "originalPrice": "N/A",
+      "link": "https://redwolfstudios-deg.itch.io/rotten",
+      "category": "Game",
+      "expiryDate": "2027-01-05T18:00:00.000Z",
+      "imageUrl": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png"
     },
     {
       "title": "Mark of the Deep",
@@ -108,18 +117,6 @@
       "requirements": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library"
     },
     {
-      "title": "Hotdog Killer",
-      "platform": "Itch.io",
-      "originalPrice": "$3.50",
-      "link": "https://imranaziz.itch.io/hotdogkiller",
-      "category": "Game",
-      "expiryDate": "2027-01-01T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2e83d619786.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-      "requirements": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!"
-    },
-    {
       "title": "Labyrinthine Dreams",
       "platform": "Itch.io",
       "originalPrice": "$5.00",
@@ -144,18 +141,6 @@
       "requirements": "1. Open the What Happened to Squad 7 page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
     },
     {
-      "title": "Liminal Lane",
-      "platform": "Itch.io",
-      "originalPrice": "$1.99",
-      "link": "https://ravenhome.itch.io/liminal-lane",
-      "category": "Game",
-      "expiryDate": "2027-01-01T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/69fe517a04b6a.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
-    },
-    {
       "title": "Easy as Pi",
       "platform": "Itch.io",
       "originalPrice": "$3.14",
@@ -168,18 +153,6 @@
       "requirements": "1. Open the Easy as Pi page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!"
     },
     {
-      "title": "Liminal Space Holiday",
-      "platform": "Itch.io",
-      "originalPrice": "$3.00",
-      "link": "https://ravenhome.itch.io/liminal-space-holiday",
-      "category": "Game",
-      "expiryDate": "2027-01-01T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aa2ad0a69420.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-      "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
-    },
-    {
       "title": "Madness Inside",
       "platform": "Itch.io",
       "originalPrice": "$6.99",
@@ -190,18 +163,6 @@
       "source": "GamerPower",
       "sourceUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
       "requirements": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
-    },
-    {
-      "title": "The Lost Painter (itchio)",
-      "platform": "Itch.io",
-      "originalPrice": "$2.99",
-      "link": "https://ravenhome.itch.io/the-lost-painter",
-      "category": "Game",
-      "expiryDate": "2027-01-01T23:59:00.000Z",
-      "imageUrl": "https://www.gamerpower.com/offers/1/69e7686e9561b.jpg",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-      "requirements": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game."
     },
     {
       "title": "Maze Burrow",
